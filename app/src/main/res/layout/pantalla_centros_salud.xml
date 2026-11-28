@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@drawable/bg_screen_soft">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="88dp" android:background="@drawable/top_green_gradient" android:gravity="center_vertical" android:paddingHorizontal="14dp">
+  <TextView android:id="@+id/btnBack" android:layout_width="42dp" android:layout_height="match_parent" android:gravity="center" android:text="‹" android:textColor="@color/white" android:textSize="34sp"/>
+  <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Centros de salud cercanos" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lista guardada en el teléfono" android:textColor="#DDF6EA" android:textSize="12sp"/>
+  </LinearLayout>
+  <TextView android:id="@+id/btnOpenMaps" android:layout_width="44dp" android:layout_height="match_parent" android:gravity="center" android:text="📍" android:textColor="@color/white" android:textSize="22sp"/>
+ </LinearLayout>
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="58dp" android:background="@drawable/bg_offline_banner" android:gravity="center_vertical" android:paddingHorizontal="16dp">
+    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="📡  Información disponible sin Internet." android:textColor="#087A58" android:textSize="14sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/btnRefreshGps" android:layout_width="42dp" android:layout_height="match_parent" android:gravity="center" android:text="↻" android:textColor="#087A58" android:textSize="24sp"/>
+   </LinearLayout>
+   <EditText android:id="@+id/searchHealth" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="10dp" android:background="@drawable/bg_card_clean" android:hint="Buscar centro de salud..." android:paddingHorizontal="16dp" android:singleLine="true" android:textColor="@color/text_dark" android:textColorHint="@color/muted"/>
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_card_clean" android:orientation="vertical" android:padding="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="34dp" android:gravity="center_vertical" android:paddingHorizontal="6dp">
+     <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🗺️  Mapa en tiempo real" android:textColor="#087A58" android:textSize="15sp" android:textStyle="bold"/>
+     <TextView android:id="@+id/txtMapStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="● Tu ubicación" android:textColor="#159947" android:textSize="11sp"/>
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="230dp" android:background="@drawable/map_bg">
+     <WebView android:id="@+id/mapWeb" android:layout_width="match_parent" android:layout_height="match_parent"/>
+     <TextView android:id="@+id/offlineMap" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:padding="22dp" android:text="📍 Ubicación GPS disponible\nMapa visual requiere Internet" android:textAlignment="center" android:textColor="#087A58" android:textSize="15sp" android:visibility="gone"/>
+    </FrameLayout>
+   </LinearLayout>
+   <TextView android:id="@+id/titleNearby" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:layout_marginBottom="8dp" android:text="Centros guardados • ordenados por cercanía" android:textColor="@color/text_dark" android:textSize="14sp" android:textStyle="bold"/>
+   <LinearLayout android:id="@+id/centersList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+  </LinearLayout>
+ </ScrollView>
+ <LinearLayout android:id="@+id/bottomNav" android:layout_width="match_parent" android:layout_height="72dp" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:layout_marginBottom="4dp" android:background="@drawable/nav_ruralsos_mint" android:elevation="6dp" android:gravity="center" android:orientation="horizontal" android:paddingTop="4dp" android:paddingBottom="4dp">
+  <TextView android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="🏠\nInicio" android:textColor="#087A58" android:textSize="13sp"/>
+  <TextView android:id="@+id/navEmergency" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="🚨\nSOS" android:textColor="#EF2B2D" android:textSize="13sp" android:textStyle="bold"/>
+  <TextView android:id="@+id/navHistory" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="🕘\nHistorial" android:textColor="#5F6873" android:textSize="13sp"/>
+  <TextView android:id="@+id/navProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="👤\nPerfil" android:textColor="#5F6873" android:textSize="13sp"/>
+ </LinearLayout>
+</LinearLayout>

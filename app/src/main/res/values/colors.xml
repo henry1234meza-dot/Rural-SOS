@@ -1,0 +1,7 @@
+<resources>
+    <color name="green_dark">#05622D</color><color name="green">#159947</color><color name="green_light">#31C96D</color>
+    <color name="red">#E63535</color><color name="red_dark">#B91F2E</color><color name="blue">#0877B8</color><color name="blue_dark">#06213D</color>
+    <color name="soft">#F4F8F6</color><color name="white">#FFFFFF</color><color name="text_dark">#111827</color><color name="muted">#657080</color>
+    <color name="line">#E5E7EB</color><color name="cream">#FFF9F2</color>
+    <color name="earth_dark">#66513C</color><color name="earth">#8B7355</color><color name="earth_soft">#F2EBDD</color>
+</resources>

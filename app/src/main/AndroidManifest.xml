@@ -1,0 +1,84 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="RuralSOS v1"
+        android:resizeableActivity="true"
+        android:theme="@style/AppTheme">
+        <receiver
+            android:name=".ServiceStateRetryReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.SERVICE_STATE" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name=".SosBootReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <activity android:name=".ConsentimientoActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".CriticalAlertActivity" android:windowSoftInputMode="adjustResize" />
+        <receiver android:name=".CriticalSmsReceiver" android:exported="true" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+        <activity android:name=".MedicalQrActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DatosMedicosActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ConfiguracionActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".HistorialActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DetalleOrientacionActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AlertaEnviadaActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".EnviandoAlertaActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".PerfilUsuarioActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".OrientacionActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".CentrosSaludActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ContactosEmergenciaActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".UbicacionActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".EmergenciaActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".PrincipalActivity" android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".RegistroUsuarioActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".InicioSesionActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BienvenidaActivity" android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".InicioActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

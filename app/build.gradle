@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' }
+
+def localConfig = new Properties()
+def localFile = rootProject.file('local.properties')
+if (localFile.exists()) localFile.withInputStream { localConfig.load(it) }
+def mapsKey = providers.environmentVariable('MAPS_API_KEY').orElse(localConfig.getProperty('MAPS_API_KEY', '')).get()
+if (!(mapsKey ==~ /[A-Za-z0-9_-]*/)) throw new GradleException('MAPS_API_KEY contiene caracteres no validos')
+
+android { buildFeatures { buildConfig true }
+    namespace 'com.example.ruralsos'; compileSdk 35
+    defaultConfig { applicationId 'com.example.ruralsos'; minSdk 23; targetSdk 35; versionCode 17; versionName '17.0'; buildConfigField 'String', 'MAPS_API_KEY', '"' + mapsKey + '"' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+dependencies {
+    implementation 'com.google.android.gms:play-services-location:21.3.0'
+    implementation 'com.google.android.gms:play-services-maps:19.0.0'
+    implementation 'com.google.zxing:core:3.5.3'
+    implementation 'androidx.work:work-runtime:2.9.1'
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}

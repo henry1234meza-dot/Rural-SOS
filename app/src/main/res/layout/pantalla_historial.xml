@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@drawable/bg_screen_soft">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="88dp" android:background="@drawable/top_green_gradient" android:gravity="center_vertical" android:paddingHorizontal="14dp">
+  <TextView android:id="@+id/btnBack" android:layout_width="42dp" android:layout_height="match_parent" android:gravity="center" android:text="‹" android:textColor="@color/white" android:textSize="34sp"/>
+  <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Historial de emergencias" android:textColor="@color/white" android:textSize="21sp" android:textStyle="bold"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Guardado en el teléfono, sin Internet" android:textColor="#DDF6EA" android:textSize="12sp"/>
+  </LinearLayout>
+ </LinearLayout>
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+   <EditText android:id="@+id/searchHistory" android:layout_width="match_parent" android:layout_height="54dp" android:background="@drawable/bg_card_clean" android:hint="⌕  Buscar en el historial..." android:paddingHorizontal="18dp" android:singleLine="true" android:textColor="@color/text_dark" android:textColorHint="@color/muted"/>
+   <LinearLayout android:id="@+id/historyContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="vertical"/>
+   <Button android:id="@+id/btnLimpiarHistorial" android:visibility="gone" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp" android:background="@drawable/bg_gray_button" android:text="Limpiar historial" android:textAllCaps="false" android:textColor="@color/red_dark" android:textStyle="bold"/>
+  </LinearLayout>
+ </ScrollView>
+ <LinearLayout android:id="@+id/bottomNav" android:layout_width="match_parent" android:layout_height="72dp" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:layout_marginBottom="4dp" android:background="@drawable/nav_ruralsos_mint" android:elevation="6dp" android:gravity="center" android:orientation="horizontal" android:paddingTop="4dp" android:paddingBottom="4dp">
+  <TextView android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="🏠\nInicio" android:textColor="#087A58" android:textSize="13sp"/>
+  <TextView android:id="@+id/navEmergency" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="🚨\nSOS" android:textColor="#EF2B2D" android:textSize="13sp" android:textStyle="bold"/>
+  <TextView android:id="@+id/navHistory" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="🕘\nHistorial" android:textColor="#5F6873" android:textSize="13sp"/>
+  <TextView android:id="@+id/navProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="👤\nPerfil" android:textColor="#5F6873" android:textSize="13sp"/>
+ </LinearLayout>
+</LinearLayout>

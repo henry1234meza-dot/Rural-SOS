@@ -1,0 +1,6 @@
+<resources><string name="app_name">RuralSOS v1</string>
+    <string name="enviando_alerta">Enviando alerta...</string>
+    <string name="tu_informaci_n_se_est_compartiendo">Tu información se está compartiendo</string>
+    <string name="obteniendo_ubicaci_n_enviando_alerta_a_contactos_notificando_servicios_de_emergencia">✅ Obteniendo ubicación ✅ Enviando alerta a contactos ✅ Notificando servicios de emergencia</string>
+    <string name="cancelar">Cancelar</string>
+</resources>

@@ -1,0 +1,20 @@
+Verificación JVM independiente (no JUnit ni Gradle).
+PASS 01 canalExitoso
+PASS 02 omiteCanalNoDisponible
+PASS 03 fallbackTrasFallo
+PASS 04 noDuplicaTrasExito
+PASS 05 pendienteNoEsEnviado
+PASS 06 pendienteDetieneOtrosCanales
+PASS 07 colaComoRespaldo
+PASS 08 sinCanales
+PASS 09 ningunCanalDisponible
+PASS 10 falloDeTodosLosCanales
+PASS 11 conservaDatosAlDelegar
+PASS 12 extensibilidadCanalNuevo
+PASS 13 mensajeIncluyeUbicacion
+PASS 14 mensajeSinLatitud
+PASS 15 mensajeSinLongitud
+PASS 16 mensajeAlergiaPositiva
+PASS 17 mensajeAlergiaNegativa
+PASS 18 mensajeDatosMedicos
+TOTAL=18 APROBADAS=18 FALLIDAS=0

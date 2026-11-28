@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@drawable/bg_screen_soft">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="82dp" android:background="@drawable/top_green_gradient" android:gravity="center_vertical" android:paddingHorizontal="16dp">
+  <TextView android:id="@+id/btnBack" android:layout_width="42dp" android:layout_height="match_parent" android:gravity="center" android:text="‹" android:textColor="@color/white" android:textSize="34sp"/>
+  <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Mi perfil" android:textColor="@color/white" android:textSize="23sp" android:textStyle="bold"/>
+  <TextView android:id="@+id/btnSettings" android:layout_width="48dp" android:layout_height="match_parent" android:gravity="center" android:text="⚙️" android:textColor="@color/white" android:textSize="22sp"/>
+ </LinearLayout>
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card_clean" android:elevation="2dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+    <ImageView android:id="@+id/imgProfile" android:layout_width="68dp" android:layout_height="68dp" android:background="@drawable/bg_icon_mint" android:padding="4dp" android:scaleType="centerCrop" android:src="@drawable/ic_family" android:contentDescription="Foto de perfil"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="14dp" android:layout_weight="1" android:orientation="vertical">
+     <TextView android:id="@+id/txtName" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:text="Carlos Cueva Chilon" android:textColor="@color/text_dark" android:textSize="18sp" android:textStyle="bold"/>
+     <TextView android:id="@+id/txtPhone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="📞 961072565" android:textColor="@color/text_dark" android:textSize="13sp"/>
+     <TextView android:id="@+id/txtEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:maxLines="2" android:ellipsize="end" android:text="Jr los robles 267" android:textColor="@color/muted" android:textSize="12sp"/>
+    </LinearLayout>
+    <Button android:id="@+id/btnEditTop" android:layout_width="68dp" android:layout_height="42dp" android:background="@drawable/bg_green_button" android:text="Editar" android:textAllCaps="false" android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+   </LinearLayout>
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="vertical"><LinearLayout android:id="@+id/btnPersonal" android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginBottom="7dp" android:background="@drawable/bg_card_clean" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="14dp" android:clickable="true" android:focusable="true">
+     <TextView android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_icon_mint" android:gravity="center" android:text="👤" android:textSize="22sp"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Información personal" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Datos básicos y dirección" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+     </LinearLayout>
+     <TextView android:layout_width="28dp" android:layout_height="match_parent" android:gravity="center" android:text="›" android:textColor="#6B7280" android:textSize="26sp"/>
+    </LinearLayout><LinearLayout android:id="@+id/btnContactsProfile" android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginBottom="7dp" android:background="@drawable/bg_card_clean" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="14dp" android:clickable="true" android:focusable="true">
+     <TextView android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_icon_mint" android:gravity="center" android:text="👥" android:textSize="22sp"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Contactos SOS" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Familia y contactos de emergencia" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+     </LinearLayout>
+     <TextView android:layout_width="28dp" android:layout_height="match_parent" android:gravity="center" android:text="›" android:textColor="#6B7280" android:textSize="26sp"/>
+    </LinearLayout><LinearLayout android:id="@+id/btnMedicalProfile" android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginBottom="7dp" android:background="@drawable/bg_card_clean" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="14dp" android:clickable="true" android:focusable="true">
+     <TextView android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_icon_mint" android:gravity="center" android:text="❤️" android:textSize="22sp"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Datos médicos" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Historia y condiciones de salud" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+     </LinearLayout>
+     <TextView android:layout_width="28dp" android:layout_height="match_parent" android:gravity="center" android:text="›" android:textColor="#6B7280" android:textSize="26sp"/>
+    </LinearLayout><LinearLayout android:id="@+id/btnConfig" android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginBottom="7dp" android:background="@drawable/bg_card_clean" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="14dp" android:clickable="true" android:focusable="true">
+     <TextView android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_icon_mint" android:gravity="center" android:text="⚙️" android:textSize="22sp"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Configuración" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Preferencias de la aplicación" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+     </LinearLayout>
+     <TextView android:layout_width="28dp" android:layout_height="match_parent" android:gravity="center" android:text="›" android:textColor="#6B7280" android:textSize="26sp"/>
+    </LinearLayout><LinearLayout android:id="@+id/btnNotif" android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginBottom="7dp" android:background="@drawable/bg_card_clean" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="14dp" android:clickable="true" android:focusable="true">
+     <TextView android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_icon_mint" android:gravity="center" android:text="🔔" android:textSize="22sp"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Notificaciones" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Alertas y recordatorios" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+     </LinearLayout>
+     <TextView android:layout_width="28dp" android:layout_height="match_parent" android:gravity="center" android:text="›" android:textColor="#6B7280" android:textSize="26sp"/>
+    </LinearLayout><LinearLayout android:id="@+id/btnLanguage" android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginBottom="7dp" android:background="@drawable/bg_card_clean" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="14dp" android:clickable="true" android:focusable="true">
+     <TextView android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_icon_mint" android:gravity="center" android:text="🌐" android:textSize="22sp"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Idioma" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold"/>
+      <TextView android:id="@+id/txtLanguageValue" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Español / Quechua" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+     </LinearLayout>
+     <TextView android:layout_width="28dp" android:layout_height="match_parent" android:gravity="center" android:text="›" android:textColor="#6B7280" android:textSize="26sp"/>
+    </LinearLayout><LinearLayout android:id="@+id/btnSecurityProfile" android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginBottom="7dp" android:background="@drawable/bg_card_clean" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="14dp" android:clickable="true" android:focusable="true">
+     <TextView android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_icon_mint" android:gravity="center" android:text="🔒" android:textSize="22sp"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Seguridad" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Bloqueo y privacidad" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+     </LinearLayout>
+     <TextView android:layout_width="28dp" android:layout_height="match_parent" android:gravity="center" android:text="›" android:textColor="#6B7280" android:textSize="26sp"/>
+    </LinearLayout><LinearLayout android:id="@+id/btnPermissionsProfile" android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginBottom="7dp" android:background="@drawable/bg_card_clean" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="14dp" android:clickable="true" android:focusable="true">
+     <TextView android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_icon_mint" android:gravity="center" android:text="🛡️" android:textSize="22sp"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Permisos" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Estado de permisos del sistema" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+     </LinearLayout>
+     <TextView android:layout_width="28dp" android:layout_height="match_parent" android:gravity="center" android:text="›" android:textColor="#6B7280" android:textSize="26sp"/>
+    </LinearLayout><LinearLayout android:id="@+id/btnAbout" android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginBottom="7dp" android:background="@drawable/bg_card_clean" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="14dp" android:clickable="true" android:focusable="true">
+     <TextView android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_icon_mint" android:gravity="center" android:text="ℹ️" android:textSize="22sp"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Acerca de RuralSOS" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Versión, términos y más" android:textColor="@color/muted" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+     </LinearLayout>
+     <TextView android:layout_width="28dp" android:layout_height="match_parent" android:gravity="center" android:text="›" android:textColor="#6B7280" android:textSize="26sp"/>
+    </LinearLayout></LinearLayout>
+   <Button android:id="@+id/btnLogout" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/bg_gray_button" android:text="🚪  Cerrar sesión" android:textAllCaps="false" android:textColor="#C62828" android:textStyle="bold"/>
+  </LinearLayout>
+ </ScrollView>
+ <LinearLayout android:id="@+id/bottomNav" android:layout_width="match_parent" android:layout_height="72dp" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:layout_marginBottom="4dp" android:background="@drawable/nav_ruralsos_mint" android:elevation="6dp" android:gravity="center" android:orientation="horizontal" android:paddingTop="4dp" android:paddingBottom="4dp">
+  <TextView android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="🏠\nInicio" android:textColor="#087A58" android:textSize="13sp"/>
+  <TextView android:id="@+id/navEmergency" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="🚨\nSOS" android:textColor="#EF2B2D" android:textSize="13sp" android:textStyle="bold"/>
+  <TextView android:id="@+id/navHistory" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="🕘\nHistorial" android:textColor="#5F6873" android:textSize="13sp"/>
+  <TextView android:id="@+id/navProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="👤\nPerfil" android:textColor="#5F6873" android:textSize="13sp"/>
+ </LinearLayout>
+</LinearLayout>
