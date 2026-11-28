@@ -5,7 +5,7 @@ Cada entrada referencia su solicitud de cambio (SC-xx) aprobada por el CCB.
 
 ## [Sin publicar]
 ### Planificado para v2.0.1
-- SC-01: validación física del autoenvío de alertas pendientes al recuperar cobertura.
+- SC-01: validación física del autoenvío; criterio: sin duplicados tras reconexión.
 - SC-02: corrección de linterna y sonido del receptor en Samsung A54 / S26.
 - SC-04: traducciones completas en quechua de Cajamarca, español e inglés.
 - H-07 (auditoría): exigir un código de emparejamiento HMAC propio en emisor y receptor.
