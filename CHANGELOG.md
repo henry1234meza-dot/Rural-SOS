@@ -5,7 +5,7 @@ Cada entrada referencia su solicitud de cambio (SC-xx) aprobada por el CCB.
 
 ## [Sin publicar]
 ### Planificado para v2.0.1
-- SC-01: prueba física de autoenvío programada en Samsung A54 con SIM (responsable: Carlos).
+- SC-01: validación física en Samsung A54 con SIM (responsable: Carlos); criterio: sin duplicados tras reconexión.
 - SC-02: corrección de linterna y sonido del receptor en Samsung A54 / S26.
 - SC-04: traducciones completas en quechua de Cajamarca, español e inglés.
 - H-07 (auditoría): exigir un código de emparejamiento HMAC propio en emisor y receptor.
