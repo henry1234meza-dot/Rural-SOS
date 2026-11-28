@@ -39,11 +39,13 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: 5. Configurar Android SDK 35
-        uses: android-actions/setup-android@v3
+      - name: 5. Aceptar licencias del Android SDK preinstalado
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
 
-      - name: 6. Instalar plataforma y build-tools
-        run: sdkmanager 'platforms;android-35' 'build-tools;34.0.0'
+      - name: 6. Instalar plataforma 35 y build-tools
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-35' 'build-tools;34.0.0'
+          echo "sdk.dir=$ANDROID_HOME" > local.properties
 
       - name: 7. Configurar Gradle
         uses: gradle/actions/setup-gradle@v4
